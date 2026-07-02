@@ -1,0 +1,32 @@
+{
+  "mouse": "extra_motion",
+  "run_name": "dataset2_p2_splithalf_unitmatchpy",
+  "session_names": ["dataset2_p2_half1", "dataset2_p2_half2"],
+  "session_order": ["dataset2_p2_half1", "dataset2_p2_half2"],
+  "ks_dirs": [
+    "/scratch/ap7151/neurips-week/03_preloc-unitmatch/dataset2_p2_splithalf/half1",
+    "/scratch/ap7151/neurips-week/03_preloc-unitmatch/dataset2_p2_splithalf/half2"
+  ],
+  "custom_raw_waveform_paths": [
+    "/scratch/ap7151/neurips-week/03_preloc-unitmatch/dataset2_p2_splithalf/half1/qMetrics/RawWaveforms",
+    "/scratch/ap7151/neurips-week/03_preloc-unitmatch/dataset2_p2_splithalf/half2/qMetrics/RawWaveforms"
+  ],
+  "unit_label_paths": [
+    "/scratch/ap7151/neurips-week/03_preloc-unitmatch/dataset2_p2_splithalf/half1/cluster_group.tsv",
+    "/scratch/ap7151/neurips-week/03_preloc-unitmatch/dataset2_p2_splithalf/half2/cluster_group.tsv"
+  ],
+  "output_root": "/scratch/ap7151/neurips-week/03_preloc-unitmatch/dataset2_p2_splithalf",
+  "unitmatch_parameters": {
+    "good_units_only": true,
+    "match_threshold": 0.5,
+    "use_data_driven_prob_thrs": false,
+    "channel_radius": 150,
+    "max_dist": 100,
+    "neighbour_dist": 50,
+    "min_new_shank_distance": 100,
+    "units_per_shank_thrs": 15,
+    "curve_fit_maxfev": 10000,
+    "niter": 2,
+    "save_match_table": true
+  }
+}

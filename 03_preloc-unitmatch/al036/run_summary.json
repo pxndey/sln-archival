@@ -1,0 +1,8 @@
+{
+  "config_path": "/scratch/ap7151/neurips-week/03_preloc-unitmatch/configs/al036_run_config.json",
+  "output_root": "/scratch/ap7151/neurips-week/03_preloc-unitmatch/al036",
+  "n_units": 2075,
+  "n_sessions": 16,
+  "match_threshold": 0.5,
+  "n_matches_thresholded": 8984
+}

@@ -1,0 +1,8 @@
+{
+  "config_path": "/scratch/ap7151/neurips-week/03_preloc-unitmatch/configs/dataset1_p2_splithalf_run_config.json",
+  "output_root": "/scratch/ap7151/neurips-week/03_preloc-unitmatch/dataset1_p2_splithalf",
+  "n_units": 92,
+  "n_sessions": 2,
+  "match_threshold": 0.5,
+  "n_matches_thresholded": 189
+}
