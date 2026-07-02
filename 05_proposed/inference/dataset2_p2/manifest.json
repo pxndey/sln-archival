@@ -1,0 +1,21 @@
+{
+  "h5_stem": "dataset2_p2",
+  "h5_path": "/scratch/ap7151/neurips-week/01_localization/h5/dataset2_p2.h5",
+  "run_name": "sln_dredge_dataset2_p2",
+  "ckpt_file": "sln_best.pt",
+  "ckpt_k_outer": 6,
+  "ckpt_epoch": 3,
+  "ckpt_val_rho": 0.8236486196517945,
+  "input_field": "waveforms",
+  "motion_used": "final_motion.npz",
+  "n_spikes": 3723302,
+  "duration_s": 2688.2997666666665,
+  "fs": 30000.0,
+  "bin_s": 1.0,
+  "voxel_pitch_um": 4.0,
+  "x_lo": -40.0,
+  "x_hi": 100.0,
+  "y_lo": 0.0,
+  "y_hi": 3840.0,
+  "computed_at": "2026-05-06T05:20:54.379090Z"
+}
