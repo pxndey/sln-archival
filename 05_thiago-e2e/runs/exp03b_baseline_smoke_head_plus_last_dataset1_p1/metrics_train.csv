@@ -1,0 +1,2 @@
+n,loss,rmse_x_local,rmse_y_local,rmse_z_local,rmse_3d_local,mae_x_local,mae_y_local,mae_z_local,epoch_time_sec,steps,global_step,mean_L_dredge,mean_L_sw3d,mean_L_var,mean_tr_cov,mean_n_bins_dropped,early_stop,epoch
+1024000,3.474692133665085,0.0,15.801232343334135,0.0,15.801232343334137,0.0,12.664078425911212,0.0,15.561650276184082,500,500,3.474692133665085,0.0,0.0,1800.8717072753907,0.0,True,1

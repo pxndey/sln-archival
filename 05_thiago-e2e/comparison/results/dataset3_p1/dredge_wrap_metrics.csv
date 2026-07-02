@@ -1,0 +1,5 @@
+method,ncc_adjacent,pearson_r_to_mean
+raw,0.728446,0.698793
+dredge_alone,0.728080,0.695957
+e2e,0.732293,0.716323
+e2e_wrap,0.731971,0.709908

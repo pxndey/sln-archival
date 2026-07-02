@@ -1,0 +1,2 @@
+n,loss,rmse_x_local,rmse_y_local,rmse_z_local,rmse_3d_local,mae_x_local,mae_y_local,mae_z_local,epoch
+349917,2.53952255185371,0.0,13.257166409086404,0.0,13.257166409086404,0.0,9.70731374182167,0.0,20

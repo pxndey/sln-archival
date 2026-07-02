@@ -1,0 +1,28 @@
+{
+  "input_field": "waveforms",
+  "target_field": "xyz_local_tpca",
+  "h5_path": "/scratch/ap7151/neurips-week/01_localization/h5/dataset2_p1.h5",
+  "splits_dir": "/scratch/ap7151/neurips-week/05_thiago-e2e/splits/dataset2_p1",
+  "epochs": 50,
+  "batch_size": 2048,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "smooth_l1_beta": 5.0,
+  "grad_clip": 5.0,
+  "early_stop_patience": 8,
+  "sched_patience": 3,
+  "sched_factor": 0.5,
+  "min_lr": 1e-05,
+  "seed": 20260502,
+  "input_channels": 10,
+  "input_time": 90,
+  "centroid_mean_xy": [
+    23.964511999999996,
+    1627.5838
+  ],
+  "centroid_std_xy": [
+    1.5996063906646592,
+    956.0656640521466
+  ],
+  "n_params": 579971
+}

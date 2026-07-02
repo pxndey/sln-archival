@@ -1,0 +1,10 @@
+{
+  "h5_path": "/scratch/ap7151/neurips-week/01_localization/h5/dataset2_p2.h5",
+  "target_field": "xyz_local_tpca",
+  "n_total": 3723302,
+  "n_nan_target": 0,
+  "n_train": 2606311,
+  "n_val": 558495,
+  "n_test": 558496,
+  "seed": 20260502
+}
