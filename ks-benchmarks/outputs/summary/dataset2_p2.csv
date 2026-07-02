@@ -1,0 +1,5 @@
+config,session,status,n_spikes,duration_s,spike_rate_hz,n_units,n_good,n_mua,n_noise,n_unassigned
+01_stock,dataset2_p2,ok,30541219,2688.3,11360.79,1336,34,1302,0,0
+02_ext_loc,dataset2_p2,ok,30515382,2688.3,11351.19,1328,38,1290,0,0
+03_ext_drift,dataset2_p2,ok,30491699,2688.3,11342.37,1307,33,1274,0,0
+05_sln_full,dataset2_p2,ok,30519094,2688.3,11352.57,1323,41,1282,0,0

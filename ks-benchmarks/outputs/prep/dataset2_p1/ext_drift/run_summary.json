@@ -1,0 +1,18 @@
+{
+  "session": "dataset2_p1",
+  "n_spikes": 3962653,
+  "fs": 30000.0,
+  "wall_time_s": 65.09,
+  "h5_path": "/scratch/ap7151/neurips-week/01_localization/h5/dataset2_p1.h5",
+  "dredge_kwargs": {
+    "direction": "y",
+    "rigid": false,
+    "win_shape": "gaussian",
+    "win_step_um": 400.0,
+    "win_scale_um": 450.0,
+    "bin_um": 1.0,
+    "bin_s": 2.1866666666666665,
+    "time_horizon_s": 1000.0,
+    "mincorr": 0.5
+  }
+}
