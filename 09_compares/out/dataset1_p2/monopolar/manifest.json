@@ -1,0 +1,11 @@
+{
+  "stem": "dataset1_p2",
+  "method": "monopolar",
+  "h5_path": "/scratch/ap7151/neurips-week/01_localization/h5/dataset1_p2.h5",
+  "n_spikes": 2128772,
+  "rigid": false,
+  "bin_s": 1.0,
+  "win_step_um": 400.0,
+  "win_scale_um": 450.0,
+  "elapsed_s": 93.12543654441833
+}

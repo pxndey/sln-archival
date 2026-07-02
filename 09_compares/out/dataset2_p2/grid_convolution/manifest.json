@@ -1,0 +1,11 @@
+{
+  "stem": "dataset2_p2",
+  "method": "grid_convolution",
+  "h5_path": "/scratch/ap7151/neurips-week/01_localization/h5/dataset2_p2.h5",
+  "n_spikes": 3723302,
+  "rigid": false,
+  "bin_s": 1.0,
+  "win_step_um": 400.0,
+  "win_scale_um": 450.0,
+  "elapsed_s": 1086.054902791977
+}

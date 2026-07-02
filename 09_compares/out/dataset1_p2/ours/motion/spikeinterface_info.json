@@ -1,0 +1,8 @@
+{
+    "version": "0.104.1",
+    "dev_mode": true,
+    "object": "Motion",
+    "num_segments": 1,
+    "direction": "y",
+    "interpolation_method": "linear"
+}
