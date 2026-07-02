@@ -1,0 +1,32 @@
+{
+  "per_method": {
+    "raw": {
+      "rho_mean_windowed": 0.7810975313186646,
+      "rho_mean_full": 0.769504725933075,
+      "entropy_mean": 6.876482963562012,
+      "n_valid_bins": 600
+    },
+    "mp_dredge": {
+      "rho_mean_windowed": 0.7806367874145508,
+      "rho_mean_full": 0.768965482711792,
+      "entropy_mean": 6.876482963562012,
+      "n_valid_bins": 600
+    },
+    "sln_iter": {
+      "rho_mean_windowed": 0.8644953966140747,
+      "rho_mean_full": 0.8559093475341797,
+      "entropy_mean": 6.630127906799316,
+      "n_valid_bins": 600
+    }
+  },
+  "verdict": {
+    "criterion_1_rho_gain": false,
+    "criterion_2_entropy_maintenance": false,
+    "passed": false,
+    "rho_raw": 0.7810975313186646,
+    "rho_mp_dredge": 0.7806367874145508,
+    "rho_sln_iter": 0.8644953966140747,
+    "ent_raw": 6.876482963562012,
+    "ent_sln_iter": 6.630127906799316
+  }
+}

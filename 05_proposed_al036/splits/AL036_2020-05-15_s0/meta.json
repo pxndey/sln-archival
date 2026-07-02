@@ -1,0 +1,15 @@
+{
+  "h5_path": "/scratch/ap7151/neurips-week/01_localization/h5/AL036_2020-05-15.h5",
+  "h5_stem": "AL036_2020-05-15",
+  "shank": 0,
+  "stem": "AL036_2020-05-15_s0",
+  "target_field": "xyz_local_tpca",
+  "max_time_s": 600.0,
+  "n_total": 1732841,
+  "n_nan_target": 0,
+  "n_kept": 35825,
+  "n_train": 25078,
+  "n_val": 5374,
+  "n_test": 5373,
+  "seed": 20260502
+}

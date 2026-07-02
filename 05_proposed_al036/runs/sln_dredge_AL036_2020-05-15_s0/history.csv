@@ -1,0 +1,2 @@
+k,epoch,train_rho,train_entropy,train_tether,train_loss,train_n_batches,train_n_spikes,train_epoch_time_sec,rho_val,entropy_val,tether_val,n_val_chunks
+0,0,0.9427389138339779,4.7789204678038955,12.87744453145385,-1.2918565263916795,509,976022,11.706317901611328,0.9347388744354248,4.770664691925049,1.3414013385772705,1
